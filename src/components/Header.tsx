@@ -129,8 +129,8 @@ export default function Header() {
             { label: 'International Students', href: '/international/etudiants' },
             { label: 'Discover Côte d’Ivoire', href: '/international/cote-divoire' },
             { label: 'Student Housing', href: '/international/logement' },
-            { label: 'Transport & Commute', href: '/international/transport' },
-            { label: 'Student Handbook', href: '/guide-etudiant' },
+            { label: 'Study Abroad Procedures', href: '/international/procedures' },
+            { label: 'International Partnerships', href: '/international/partenariats' },
           ],
         },
         {
@@ -142,7 +142,7 @@ export default function Header() {
             { label: 'Resources & E-Learning', href: '/ressources' },
             { label: 'Alumni Testimonials', href: '/temoignages' },
             { label: 'Student Handbook', href: '/guide-etudiant' },
-            { label: 'Transport', href: '/transport1' },
+            { label: 'Transport', href: '/vie-campus/transport' },
           ],
         },
         {
@@ -183,8 +183,8 @@ export default function Header() {
             { label: 'Estudiantes Internacionales', href: '/international/etudiants' },
             { label: 'Costa de Marfil', href: '/international/cote-divoire' },
             { label: 'Alojamiento', href: '/international/logement' },
-            { label: 'Transporte', href: '/international/transport' },
-            { label: 'Guía del Estudiante', href: '/guide-etudiant' },
+            { label: 'Trámites para estudiar en el extranjero', href: '/international/procedures' },
+            { label: 'Alianzas internacionales', href: '/international/partenariats' },
           ],
         },
         {
@@ -196,6 +196,7 @@ export default function Header() {
             { label: 'Recursos y E-Learning', href: '/ressources' },
             { label: 'Testimonios', href: '/temoignages' },
             { label: 'Guía del Estudiante', href: '/guide-etudiant' },
+            { label: 'Transporte', href: '/vie-campus/transport' },
           ],
         },
         {

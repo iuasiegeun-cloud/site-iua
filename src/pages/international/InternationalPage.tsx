@@ -3,8 +3,7 @@ import {
   Globe,
   Plane,
   Compass,
-  Home,
-  Bus,
+  Home,
   ArrowRight,
   ShieldCheck,
   Building2,
@@ -44,11 +43,18 @@ export default function InternationalPage() {
       badge: 'Se Loger',
     },
     {
-      title: 'Transports & Déplacements',
-      desc: 'Comment circuler facilement à Abidjan : bus SOTRA, VTC (Yango, Uber, Heetch), taxis compteurs et lignes rapides.',
-      link: '/international/transport',
-      icon: Bus,
-      badge: 'Mobilité Urbaine',
+      title: 'Procédures d’études à l’international',
+      desc: 'Les étapes pour partir : dossier IUA, France, Canada, Chine.',
+      link: '/international/procedures',
+      icon: Compass,
+      badge: 'Partir étudier',
+    },
+    {
+      title: 'Partenariats internationaux',
+      desc: 'Les universités partenaires de l’IUA, pays par pays.',
+      link: '/international/partenariats',
+      icon: Users2,
+      badge: 'Partenaires',
     },
   ]
 

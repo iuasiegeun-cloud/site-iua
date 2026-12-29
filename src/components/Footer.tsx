@@ -25,8 +25,8 @@ export default function Footer() {
         'International Students': [
           { label: 'Côte d’Ivoire', href: '/international/cote-divoire' },
           { label: 'Student Housing', href: '/international/logement' },
-          { label: 'Transport & Commute', href: '/international/transport' },
-          { label: 'Student Handbook', href: '/guide-etudiant' },
+            { label: 'Study Abroad Procedures', href: '/international/procedures' },
+            { label: 'International Partnerships', href: '/international/partenariats' },
         ],
       }
     }
@@ -50,8 +50,8 @@ export default function Footer() {
         'Estudiantes Internacionales': [
           { label: 'Costa de Marfil', href: '/international/cote-divoire' },
           { label: 'Alojamiento', href: '/international/logement' },
-          { label: 'Transporte', href: '/international/transport' },
-          { label: 'Guía del Estudiante', href: '/guide-etudiant' },
+            { label: 'Trámites para estudiar en el extranjero', href: '/international/procedures' },
+            { label: 'Alianzas internacionales', href: '/international/partenariats' },
         ],
       }
     }

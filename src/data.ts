@@ -81,11 +81,8 @@ export const topNav = [
         label: 'Logement',
         href: '/international/logement',
       },
-
-      {
-        label: 'Transport',
-        href: '/international/transport',
-      },
+            { label: 'Procédures d’études à l’international', href: '/international/procedures' },
+            { label: 'Partenariats internationaux', href: '/international/partenariats' },
     ],
   },
 
@@ -113,6 +110,7 @@ export const topNav = [
         label: 'Guide de l’étudiant',
         href: '/guide-etudiant',
       },
+      { label: 'Transport', href: '/vie-campus/transport' },
     ],
   },
 
@@ -207,13 +205,13 @@ export const mainNav = [
       },
 
       {
-        label: 'Transport',
-        href: '/international/transport',
+        label: 'Procédures d’études à l’international',
+        href: '/international/procedures',
       },
 
       {
-        label: 'Guide de l’étudiant',
-        href: '/guide-etudiant',
+        label: 'Partenariats internationaux',
+        href: '/international/partenariats',
       },
     ],
   },
@@ -243,6 +241,7 @@ export const mainNav = [
         label: 'Guide de l’étudiant',
         href: '/guide-etudiant',
       },
+      { label: 'Transport', href: '/vie-campus/transport' },
     ],
   },
 
@@ -551,6 +550,16 @@ export const footerLinks = {
       label: 'Insertion professionnelle',
       href: '/insertion-professionnelle',
     },
+
+    {
+      label: 'Transport',
+      href: '/vie-campus/transport',
+    },
+
+    {
+      label: 'Guide de l’étudiant',
+      href: '/guide-etudiant',
+    },
   ],
 
   'Nos facultés': faculties.map((f) => ({
@@ -570,13 +579,13 @@ export const footerLinks = {
     },
 
     {
-      label: 'Transport',
-      href: '/international/transport',
+      label: 'Procédures d’études à l’international',
+      href: '/international/procedures',
     },
 
     {
-      label: 'Guide de l’étudiant',
-      href: '/guide-etudiant',
+      label: 'Partenariats internationaux',
+      href: '/international/partenariats',
     },
   ],
 } as const

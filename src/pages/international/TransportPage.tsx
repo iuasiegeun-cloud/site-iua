@@ -51,7 +51,7 @@ export default function TransportPage() {
         subtitle="Découvrez tous les moyens de transport urbain pour rejoindre facilement le campus de l'IUA aux II Plateaux et explorer la capitale ivoirienne en toute sérénité."
         badge="Mobilité Urbaine"
         breadcrumbs={[
-          { label: 'International', href: '/international' },
+          { label: 'Vie de campus', href: '/vie-campus' },
           { label: 'Transport' },
         ]}
         bgImage="/assets/amphi-2.jpg"

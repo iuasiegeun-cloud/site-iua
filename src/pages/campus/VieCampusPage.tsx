@@ -115,6 +115,10 @@ export default function VieCampusPage() {
         </div>
       </section>
 
+      <div className="text-center pb-12">
+        <Link to="/vie-campus/transport" className="inline-flex px-6 py-3 bg-navy-900 text-white font-bold text-sm rounded-xl">Voir les cars de l’IUA et leurs arrêts</Link>
+      </div>
+
       {/* Campus Links Banner */}
       <section className="py-16 bg-navy-900 text-white">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
