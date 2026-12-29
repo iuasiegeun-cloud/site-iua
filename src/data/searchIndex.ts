@@ -266,7 +266,7 @@ export const searchIndex: SearchItem[] = [
     title: 'Programme de Mobilité Internationale',
     category: 'international',
     categoryLabel: 'International',
-    description: 'Double diplomation et semestres d’échanges académiques avec nos universités européennes partenaires (France, Espagne, etc.).',
+    description: 'Échanges d’un semestre ou d’un an dans nos universités partenaires en Europe, en Amérique du Nord, en Asie et en Afrique : conditions, étapes et calendrier.',
     href: '/international/mobilite',
     keywords: ['mobilite internationale', 'echanges', 'etudier en france', 'double diplome', 'erasmus', 'rennes', 'lyon 3', 'champollion'],
     badge: 'Mobilité',

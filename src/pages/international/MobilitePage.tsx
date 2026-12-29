@@ -12,67 +12,17 @@ import {
   Building,
 } from 'lucide-react'
 import PageHero from '../../components/PageHero'
+import { conditions, etapesIUA, vagues } from '../../data/mobilite'
+import { partenaires } from '../../data/partenairesIntl'
 
 export default function MobilitePage() {
   const [activeTab, setActiveTab] = useState<'conditions' | 'etapes' | 'destinations'>('conditions')
-
-  const destinations = [
-    {
-      country: 'France',
-      unis: [
-        { name: 'Université de Rennes 1', field: 'Sciences & Technologies, Économie-Gestion' },
-        { name: 'Université Jean Moulin Lyon 3', field: 'Droit Privé, Droit Public, Management' },
-        { name: 'Nantes Université', field: 'Sciences Économiques, Finance & Banque' },
-        { name: 'INU Jean-François Champollion', field: 'Informatique, Lettres, Sciences Sociales' },
-        { name: 'Université Clermont Auvergne', field: 'Gestion de Projets & Économie' },
-      ],
-    },
-    {
-      country: 'Royaume-Uni & Canada',
-      unis: [
-        { name: 'Programmes Passerelles anglophones', field: 'Business Administration & International Law' },
-        { name: 'Partenariats d’immersion linguistique', field: 'Perfectionnement Anglais des Affaires' },
-      ],
-    },
-  ]
-
-  const eligibilityCriteria = [
-    'Être régulièrement inscrit à l’IUA depuis au moins 1 année académique',
-    'Avoir validé l’intégralité des crédits ECTS / CAMES requis (minimum fin de L2 ou L3 pour départ en Master)',
-    'Avoir une moyenne générale supérieure ou égale à 12/20 sur l’ensemble du cursus',
-    'Justifier d’un comportement exemplaire et de l’absence de sanctions disciplinaires',
-    'Avoir un avis favorable du Responsable Pédagogique et du Doyen de Faculté',
-    'Justifier des ressources financières nécessaires pour la prise en charge du séjour et du logement',
-  ]
-
-  const steps = [
-    {
-      num: '01',
-      title: 'Sélection du programme',
-      desc: 'Consultez la liste des universités partenaires compatibles avec votre filière et participez aux réunions d’information organisées en Novembre.',
-    },
-    {
-      num: '02',
-      title: 'Dépôt du dossier de mobilité',
-      desc: 'Transmettez votre dossier au Pôle Relations Internationales de l’IUA comprenant relevés de notes, CV, lettre de motivation et projet d’études.',
-    },
-    {
-      num: '03',
-      title: 'Commission de sélection & Entretien',
-      desc: 'Passage devant le jury paritaire IUA / Université partenaire pour validation pédagogique de la candidature.',
-    },
-    {
-      num: '04',
-      title: 'Procédure Campus France & Visa',
-      desc: 'Accompagnement personnalisé par l’IUA pour la création du compte Études en France, le rendez-vous consulaire et la recherche de logement.',
-    },
-  ]
 
   return (
     <div className="bg-gray-50 min-h-screen">
       <PageHero
         title="Programme de Mobilité Internationale"
-        subtitle="Vivez une expérience académique et culturelle unique grâce à nos conventions d'échanges et de doubles diplômes avec des universités européennes."
+        subtitle="Poursuivez une partie de vos études dans une université partenaire en Europe, en Amérique du Nord, en Asie ou en Afrique."
         badge="Mobilité & Échanges"
         breadcrumbs={[
           { label: 'International', href: '/international' },
@@ -132,12 +82,12 @@ export default function MobilitePage() {
                   <h3 className="text-xl font-bold text-navy-900 font-display">
                     Conditions pour Candidater à la Mobilité
                   </h3>
-                  <p className="text-xs text-gray-500">Critères fixés par la Direction des Affaires Internationales</p>
+                  <p className="text-xs text-gray-500">Pour candidater, l’étudiant doit :</p>
                 </div>
               </div>
 
               <div className="space-y-4 mb-8">
-                {eligibilityCriteria.map((crit, idx) => (
+                {conditions.map((crit, idx) => (
                   <div key={idx} className="flex items-start gap-3 p-3.5 bg-gray-50 rounded-xl border border-gray-100 text-xs sm:text-sm text-gray-800">
                     <CheckCircle2 size={18} className="text-emerald-600 shrink-0 mt-0.5" />
                     <span>{crit}</span>
@@ -148,7 +98,12 @@ export default function MobilitePage() {
               <div className="p-4 bg-navy-50 rounded-2xl border border-navy-100 flex items-start gap-3 text-xs text-navy-900">
                 <HelpCircle size={18} className="text-navy-900 shrink-0 mt-0.5" />
                 <div>
-                  <strong>Calendrier annuel :</strong> Les candidatures pour les départs de l'année suivante s'ouvrent dès le <strong>1er Novembre</strong> et se clôturent le <strong>15 Février</strong>.
+                  <strong>Calendrier des candidatures :</strong>
+                  <ul className="mt-1 space-y-1">
+                    {vagues.map((v) => (
+                      <li key={v.nom}>{v.nom} : <strong>{v.periode.toLowerCase()}</strong> ({v.semestre})</li>
+                    ))}
+                  </ul>
                 </div>
               </div>
             </div>
@@ -166,12 +121,17 @@ export default function MobilitePage() {
               </div>
 
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-                {steps.map((st, idx) => (
+                {etapesIUA.map((st, idx) => (
                   <div key={idx} className="bg-white p-6 rounded-2xl border border-gray-200 shadow-sm flex flex-col justify-between">
                     <div>
-                      <span className="text-2xl font-black text-gold-500 font-display">{st.num}</span>
-                      <h4 className="text-base font-bold text-navy-900 mt-2 mb-2 font-display">{st.title}</h4>
-                      <p className="text-xs text-gray-600 leading-relaxed">{st.desc}</p>
+                      <span className="text-2xl font-black text-gold-500 font-display">{idx + 1}</span>
+                      <h4 className="text-base font-bold text-navy-900 mt-2 mb-2 font-display">{st.titre}</h4>
+                      <p className="text-xs text-gray-600 leading-relaxed">{st.texte}</p>
+                      {st.pieces && (
+                        <ul className="mt-2 list-disc pl-4 space-y-1 text-xs text-gray-600">
+                          {st.pieces.map((p) => <li key={p}>{p}</li>)}
+                        </ul>
+                      )}
                     </div>
                   </div>
                 ))}
@@ -181,20 +141,19 @@ export default function MobilitePage() {
 
           {activeTab === 'destinations' && (
             <div className="space-y-8">
-              {destinations.map((dest, idx) => (
-                <div key={idx} className="bg-white rounded-3xl p-8 border border-gray-200 shadow-sm">
+              {partenaires.map(([pays, unis]) => (
+                <div key={pays} className="bg-white rounded-3xl p-8 border border-gray-200 shadow-sm">
                   <div className="flex items-center gap-3 mb-6 pb-4 border-b border-gray-100">
                     <Building className="text-navy-900" size={24} />
                     <h3 className="text-xl font-bold text-navy-900 font-display">
-                      Accords Partenaires — {dest.country}
+                      Accords Partenaires — {pays}
                     </h3>
                   </div>
 
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                    {dest.unis.map((u, uIdx) => (
-                      <div key={uIdx} className="p-4 bg-gray-50 rounded-2xl border border-gray-200">
-                        <h4 className="font-bold text-sm text-navy-900">{u.name}</h4>
-                        <p className="text-xs text-gray-600 mt-1">Filières concernées : {u.field}</p>
+                    {unis.map((u) => (
+                      <div key={u} className="p-4 bg-gray-50 rounded-2xl border border-gray-200">
+                        <h4 className="font-bold text-sm text-navy-900">{u}</h4>
                       </div>
                     ))}
                   </div>
@@ -212,13 +171,13 @@ export default function MobilitePage() {
             Vous avez un projet d'études à l'international ?
           </h3>
           <p className="text-gray-300 text-xs sm:text-sm max-w-xl mx-auto mb-6">
-            Prenez rendez-vous avec le Responsable des Relations Internationales de l'IUA pour étudier vos options de mobilité.
+            Contactez le Service de Mobilité Internationale de l'IUA pour identifier le programme adapté à votre projet.
           </p>
           <Link
-            to="/contact"
+            to="/international/procedures"
             className="inline-flex items-center gap-2 px-6 py-3 bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-xs rounded-xl shadow-lg transition-colors"
           >
-            <span>Contacter le Bureau International</span>
+            <span>Voir la procédure complète et les contacts</span>
             <ArrowRight size={15} />
           </Link>
         </div>
