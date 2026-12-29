@@ -16,7 +16,7 @@ import {
 import PageHero from '../../components/PageHero'
 
 export default function AdmissionsPage() {
-  const [selectedStatus, setSelectedStatusd ] = useState<'non-affecte' | 'affecte' | 'international'>('non-affecte')
+  const [selectedStatus, setSelectedStatus] = useState<'non-affecte' | 'affecte' | 'international'>('non-affecte')
   const [openFaq, setOpenFaq] = useState<number | null>(0)
 
   const steps = [
