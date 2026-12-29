@@ -18,7 +18,7 @@ export default function WhyIUA() {
         <Reveal className="order-2 lg:order-1">
           <div className="rounded-3xl overflow-hidden shadow-card border-4 border-white/40">
             <img
-              src="/assets/team-1.jpg"
+              src="/assets/amphi-2.jpg"
               alt="Étudiants de l'Institut Universitaire d'Abidjan"
               className="w-full h-[360px] object-cover"
             />

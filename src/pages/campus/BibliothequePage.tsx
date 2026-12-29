@@ -4,7 +4,6 @@ import {
   BookOpen,
   Laptop,
   Search,
-  Building,
   Globe2,
   Clock,
   CheckCircle2,
@@ -13,12 +12,11 @@ import {
   ExternalLink,
   ShieldCheck,
   Users,
-  Download,
-  HelpCircle,
   Sparkles,
   ArrowRight,
   Database,
   Library,
+  LogIn,
 } from 'lucide-react'
 import PageHero from '../../components/PageHero'
 
@@ -164,8 +162,21 @@ export default function BibliothequePage() {
         bgImage="/assets/amphi-2.jpg"
       />
 
+      {/* Bouton de connexion à la bibliothèque (chevauche le hero) */}
+      <div className="relative z-10 -mt-8 flex justify-center px-4">
+        <a
+          href="https://mobile-yn63.onrender.com/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-3 rounded-full bg-gold-500 px-8 py-4 text-sm sm:text-base font-bold text-navy-950 shadow-2xl ring-4 ring-white transition-all hover:bg-gold-400 hover:-translate-y-0.5 focus:outline-none focus:ring-gold-300"
+        >
+          <LogIn size={20} />
+          Se connecter à la bibliothèque
+        </a>
+      </div>
+
       {/* Chiffres clés */}
-      <section className="py-10 bg-white border-b border-gray-200">
+      <section className="pt-16 pb-10 bg-white border-b border-gray-200">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {stats.map((st, idx) => (

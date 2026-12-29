@@ -14,11 +14,11 @@ import PageHero from '../../components/PageHero'
 
 export default function CoteDivoirePage() {
   const budgetItems = [
-    { item: 'Logement étudiant (Studio / Chambre aux II Plateaux)', cost: '80 000 - 150 000 FCFA (~120 - 230 €)' },
-    { item: 'Restauration & Alimentation mensuelle', cost: '50 000 - 90 000 FCFA (~75 - 140 €)' },
-    { item: 'Transports urbains (Bus, VTC, Taxis)', cost: '25 000 - 45 000 FCFA (~38 - 70 €)' },
-    { item: 'Téléphonie & Forfait Internet 4G/Fibre', cost: '10 000 - 20 000 FCFA (~15 - 30 €)' },
-    { item: 'Loisirs & Dépenses diverses', cost: '20 000 - 40 000 FCFA (~30 - 60 €)' },
+    { item: 'Logement étudiant (Studio / Chambre aux II Plateaux)', cost: '80 000 - 150 000 FCFA ' },
+    { item: 'Restauration & Alimentation mensuelle', cost: '50 000 - 90 000 FCFA ' },
+    { item: 'Transports urbains (Bus, VTC, Taxis)', cost: '25 000 - 45 000 FCFA ' },
+    { item: 'Téléphonie & Forfait Internet 4G/Fibre', cost: '10 000 - 20 000 FCFA ' },
+    { item: 'Loisirs & Dépenses diverses', cost: '20 000 - 40 000 FCFA ' },
   ]
 
   const practicalTips = [
@@ -29,7 +29,7 @@ export default function CoteDivoirePage() {
     },
     {
       title: 'Monnaie & Moyens de Paiement',
-      desc: 'La monnaie locale est le Franc CFA (XOF), avec une parité fixe avec l’Euro (1 € = 655,957 FCFA). Les paiements mobiles (Wave, Orange Money, MTN) sont acceptés partout pour les achats quotidiens.',
+      desc: 'La monnaie locale est le Franc CFA (XOF). Les paiements mobiles (Wave, Orange Money, MTN) sont acceptés partout pour les achats quotidiens.',
       icon: Coins,
     },
     {
@@ -133,7 +133,7 @@ export default function CoteDivoirePage() {
             <div className="mt-6 pt-6 border-t border-gray-200 flex flex-col sm:flex-row items-center justify-between gap-4 bg-navy-900 text-white p-6 rounded-2xl">
               <div>
                 <p className="text-xs text-gray-300">Budget Mensuel Total Moyen Recommandé</p>
-                <p className="text-xl md:text-2xl font-bold font-display text-gold-400">185 000 à 345 000 FCFA (~280 € à 530 €)</p>
+                <p className="text-xl md:text-2xl font-bold font-display text-gold-400">185 000 à 345 000 FCFA </p>
               </div>
               <Link
                 to="/international/logement"

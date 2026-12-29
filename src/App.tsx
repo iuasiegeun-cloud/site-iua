@@ -27,7 +27,7 @@ import InternationalPage from './pages/international/InternationalPage'
 import MobilitePage from './pages/international/MobilitePage'
 import EtudiantsIntlPage from './pages/international/EtudiantsIntlPage'
 import CoteDivoirePage from './pages/international/CoteDivoirePage'
-import LogementPage from './pages/international/LogementPage'
+
 import TransportPage from './pages/international/TransportPage'
 
 // Pages Campus
@@ -124,7 +124,6 @@ function Layout() {
           <Route path="/international/mobilite" element={<MobilitePage />} />
           <Route path="/international/etudiants" element={<EtudiantsIntlPage />} />
           <Route path="/international/cote-divoire" element={<CoteDivoirePage />} />
-          <Route path="/international/logement" element={<LogementPage />} />
           <Route path="/international/transport" element={<TransportPage />} />
 
           {/* ==================== VIE DE CAMPUS ==================== */}

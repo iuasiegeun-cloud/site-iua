@@ -16,7 +16,7 @@ import {
 import PageHero from '../../components/PageHero'
 
 export default function AdmissionsPage() {
-  const [selectedStatus, setSelectedStatus] = useState<'non-affecte' | 'affecte' | 'international'>('non-affecte')
+  const [selectedStatus, setSelectedStatusd ] = useState<'non-affecte' | 'affecte' | 'international'>('non-affecte')
   const [openFaq, setOpenFaq] = useState<number | null>(0)
 
   const steps = [
@@ -73,10 +73,10 @@ export default function AdmissionsPage() {
     },
     'international': {
       title: 'Étudiants Internationaux & Zone Hors UEMOA',
-      licence12: '1 400 000 FCFA / an (env. 2 135 €)',
-      licence3: '1 550 000 FCFA / an (env. 2 360 €)',
-      master1: '1 800 000 FCFA / an (env. 2 745 €)',
-      master2: '2 000 000 FCFA / an (env. 3 050 €)',
+      licence12: '1 400 000 FCFA / an ',
+      licence3: '1 550 000 FCFA / an ',
+      master1: '1 800 000 FCFA / an ',
+      master2: '2 000 000 FCFA / an ',
       inscription: '200 000 FCFA (accueil aéroport, accompagnement visa, intégration inclus)',
       modalites: 'Acompte de 50% à l’inscription, solde en 2 versements',
     },

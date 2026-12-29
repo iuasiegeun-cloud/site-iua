@@ -142,6 +142,7 @@ export default function Header() {
             { label: 'Resources & E-Learning', href: '/ressources' },
             { label: 'Alumni Testimonials', href: '/temoignages' },
             { label: 'Student Handbook', href: '/guide-etudiant' },
+            { label: 'Transport', href: '/transport1' },
           ],
         },
         {
@@ -295,7 +296,7 @@ export default function Header() {
                 <img
                   src="/assets/logo-iua.png"
                   alt="IUA — Institut Universitaire d'Abidjan"
-                  className="h-16 w-16 object-contain"
+                  className="h-20 w-20 object-contain"
                 />
               </Link>
 
@@ -312,8 +313,8 @@ export default function Header() {
                     <Link
                       to={item.href}
                       onClick={closeMenus}
-                      className="flex items-center gap-1.5 border border-navy-900 text-navy-900 font-serif text-[13px] tracking-wide uppercase px-5 py-2.5 hover:bg-navy-900 hover:text-white transition-colors"
-                    >
+                      className="flex items-center gap-1.5 border border-navy-900 text-navy-900 font-serif text-[13px] tracking-wide uppercase px-5 py-2.5 rounded-full hover:bg-navy-900 hover:text-white transition-all duration-300"
+                    >                    
                       {item.label}
                       {item.children && item.children.length > 0 && (
                         <ChevronDown size={13} className="opacity-60" />
